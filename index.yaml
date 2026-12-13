@@ -318,6 +318,15 @@ entries:
     version: 0.0.1
   keycloak:
   - apiVersion: v2
+    created: "2026-12-13T11:33:18.386680399Z"
+    description: Keycloak with postgrees
+    digest: 534338940f07f981dc1086cf6f3dca0380eb9cf0c9ca48d6786be67aed5dc041
+    name: keycloak
+    type: application
+    urls:
+    - https://github.com/test-organisation-bridzinppp/banksystem-helm/releases/download/keycloak-0.0.3/keycloak-0.0.3.tgz
+    version: 0.0.3
+  - apiVersion: v2
     created: "2026-10-10T12:53:55.612023493Z"
     description: Keycloak with postgrees
     digest: 6ce425178f8c2b014244e5bcb803a9597dcab660166c397956d7093d91c3cdd0
@@ -357,4 +366,4 @@ entries:
     urls:
     - https://github.com/test-organisation-bridzinppp/banksystem-helm/releases/download/redis-0.0.2/redis-0.0.2.tgz
     version: 0.0.2
-generated: "2026-11-28T15:41:21.778906171Z"
+generated: "2026-12-13T11:33:18.386733847Z"

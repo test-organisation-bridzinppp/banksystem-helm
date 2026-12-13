@@ -1,0 +1,19 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+
+name: banksystem
+
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      # RabbitMQ AMQP
+      - containerPort: 30000
+        hostPort: 30000
+        listenAddress: "127.0.0.1"
+        protocol: TCP
+
+      # RabbitMQ Management UI
+      - containerPort: 30001
+        hostPort: 30001
+        listenAddress: "127.0.0.1"
+        protocol: TCP

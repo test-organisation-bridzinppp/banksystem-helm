@@ -1,6 +1,10 @@
 rabbitmq:
   namespace: rabbitmq
+  storageClassName: hostpath
+redis:
+  namespace: redis
+  storageClassName: hostpath
 banksystemapi:
   image:
     repository: bridzinppp/banksystem-api
-    tag: "1.0.7"
+    tag: "1.0.8"

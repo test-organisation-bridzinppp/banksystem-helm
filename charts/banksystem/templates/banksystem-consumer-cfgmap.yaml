@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: banksystem-consumer-cfgmap
+  namespace: banksystem
+data:
+  ConnectionStrings__SqlServer: "Server=banksystem-consumer-externalsvc,1433;Database=BankSystem;Integrated Security=True;TrustServerCertificate=True;"
+  ConnectionStrings__rabbitmq: "amqp://guest:guest@rabbitmq:5672"

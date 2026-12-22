@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: banksystem-worker-sa
+  labels:
+    app: banksystem-worker-host
+automountServiceAccountToken: true

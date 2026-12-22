@@ -1,0 +1,47 @@
+apiVersion: v1
+kind: Deployment
+metadata:
+    name: banksystem-worker-host    
+    labels:
+        app: banksystem-worker-host
+        name: banksystem-worker-host
+spec:
+    replicas: 1
+    selector:
+      matchLabels:
+        app: banksystem-worker-host
+    template:
+        metadata:
+          labels:
+            app: banksystem-worker-host
+        spec:
+            serviceAccountName: banksystem-worker-sa
+            containers:
+            - name: banksystem-worker-host
+              image: {{ .Values.banksystemworker.image.repository }}:{{ .Values.banksystemworker.image.tag }}
+              envFrom:
+              - configMapRef:
+                name: banksystem-worker-cfgmap
+              ports:
+              - containerPort: 8080
+                name: http
+                protocol: TCP
+              resources:
+                requests:
+                  memory: "64Mi"
+                  cpu: "250m"
+                limits:
+                  memory: "128Mi"
+                  cpu: "500m"
+              livenessProbe:
+                httpGet:
+                  path: /healthy
+                  port: 8080
+                initialDelaySeconds: 30
+                periodSeconds: 10
+              readinessProbe:
+                httpGet:
+                  path: /ready
+                  port: 8080
+                initialDelaySeconds: 5
+                periodSeconds: 5

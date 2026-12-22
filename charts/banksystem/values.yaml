@@ -7,4 +7,12 @@ redis:
 banksystemapi:
   image:
     repository: bridzinppp/banksystem-api
-    tag: "1.0.8"
+    tag: "1.0.9"
+banksystemconsumer:
+  image:
+    repository: bridzinppp/banksystem-consumer-host
+    tag: "1.0.9"
+banksystemworker:
+  image:
+    repository: bridzinppp/banksystem-worker-host
+    tag: "1.0.9"

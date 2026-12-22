@@ -1,0 +1,11 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: banksystem-worker-pdb
+  labels:
+    app: banksystem-worker-host
+spec:
+  minAvailable: 1  
+  selector:
+    matchLabels:
+      app: banksystem-worker-host

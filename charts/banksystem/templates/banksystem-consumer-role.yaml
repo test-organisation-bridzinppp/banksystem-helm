@@ -1,0 +1,25 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: banksystem-consumer-role
+  labels:
+    app: banksystem-consumer-host
+rules:
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: banksystem-consumer-rolebinding
+  labels:
+    app: banksystem-consumer-host
+subjects:
+- kind: ServiceAccount
+  name: banksystem-consumer-sa
+  namespace: default
+roleRef:
+  kind: Role
+  name: banksystem-consumer-role
+  apiGroup: rbac.authorization.k8s.io

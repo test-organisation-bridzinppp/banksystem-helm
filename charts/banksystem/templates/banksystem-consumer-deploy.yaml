@@ -1,4 +1,4 @@
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
     name: banksystem-consumer-host
@@ -15,8 +15,8 @@ spec:
         app: banksystem-consumer-host
         name: banksystem-consumer-host
     spec:
-      serviceAccountName: babnksystem-consumer-sa
-      continers:
+      serviceAccountName: banksystem-consumer-sa
+      containers:
         - name: banksystem-consumer-host
           image: {{ .Values.banksystemconsumer.image.repository }}:{{ .Values.banksystemconsumer.image.tag }}
           envFrom:

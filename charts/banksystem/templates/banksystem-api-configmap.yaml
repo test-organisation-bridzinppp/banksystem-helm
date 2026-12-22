@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: banksystem-api-config
-  namespace: banksystem
+  namespace: {{ .Release.Namespace }}
 data:
   ConnectionStrings__DefaultConnection: "Server=banksystem-api-externalsvc,1433;Database=BankSystem;Integrated Security=True;TrustServerCertificate=True;"
   Keycloak__AuthorizationUrl: "http://keycloak.keycloak.svc.cluster.local:8080/realms/first/protocol/openid-connect/auth"

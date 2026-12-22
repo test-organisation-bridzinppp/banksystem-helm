@@ -18,7 +18,7 @@ metadata:
 subjects:
 - kind: ServiceAccount
   name: banksystem-consumer-sa
-  namespace: default
+  namespace: {{ .Release.Namespace }}
 roleRef:
   kind: Role
   name: banksystem-consumer-role

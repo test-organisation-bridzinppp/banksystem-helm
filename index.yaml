@@ -3,6 +3,26 @@ entries:
   banksystem:
   - apiVersion: v2
     appVersion: 1.0.12
+    created: "2026-12-25T17:23:54.81007481Z"
+    dependencies:
+    - name: rabbitmq
+      repository: https://test-organisation-bridzinppp.github.io/banksystem-helm/
+      version: 0.0.3
+    - name: redis
+      repository: https://test-organisation-bridzinppp.github.io/banksystem-helm/
+      version: 0.0.3
+    - name: keycloak
+      repository: https://test-organisation-bridzinppp.github.io/banksystem-helm/
+      version: 0.0.3
+    description: A Helm chart for Kubernetes
+    digest: 3a14b5755db9e2a45423f6abdfa50f19aa9754276f8986400062db461236c4cd
+    name: banksystem
+    type: application
+    urls:
+    - https://github.com/test-organisation-bridzinppp/banksystem-helm/releases/download/banksystem-0.3.8/banksystem-0.3.8.tgz
+    version: 0.3.8
+  - apiVersion: v2
+    appVersion: 1.0.12
     created: "2026-12-25T17:11:22.271253902Z"
     dependencies:
     - name: rabbitmq
@@ -566,4 +586,4 @@ entries:
     urls:
     - https://github.com/test-organisation-bridzinppp/banksystem-helm/releases/download/redis-0.0.2/redis-0.0.2.tgz
     version: 0.0.2
-generated: "2026-12-25T17:11:22.271364208Z"
+generated: "2026-12-25T17:23:54.810258857Z"

@@ -4,5 +4,5 @@ metadata:
   name: banksystem-consumer-cfgmap
   namespace: {{ .Release.Namespace }}
 data:
-  ConnectionStrings__SqlServer: "Server=banksystem-consumer-externalsvc,1433;Database=BankSystem;Integrated Security=True;TrustServerCertificate=True;"
+  ConnectionStrings__SqlServer: "Server=banksystem-consumer-externalsvc,1433;Database=BankSystem;Persist Security Info=True;User ID=piotr1980;Password=80486Dx266!;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;"
   ConnectionStrings__rabbitmq: "amqp://guest:guest@rabbitmq.rabbitmq.svc.cluster.local:5672"

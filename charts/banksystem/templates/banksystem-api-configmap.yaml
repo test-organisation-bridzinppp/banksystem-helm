@@ -4,6 +4,6 @@ metadata:
   name: banksystem-api-config
   namespace: {{ .Release.Namespace }}
 data:
-  ConnectionStrings__DefaultConnection: "Server=banksystem-api-externalsvc,1433;Database=BankSystem;Integrated Security=True;TrustServerCertificate=True;"
+  ConnectionStrings__DefaultConnection: "Server=banksystem-api-externalsvc,1433;Database=BankSystem;Persist Security Info=True;User ID=piotr1980;Password=80486Dx266!;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;"
   Keycloak__AuthorizationUrl: "http://keycloak.keycloak.svc.cluster.local:8080/realms/first/protocol/openid-connect/auth"
   Keycloak__TokenUrl: "http://keycloak.keycloak.svc.cluster.local:8080/realms/first/protocol/openid-connect/token"

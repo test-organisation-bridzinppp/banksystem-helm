@@ -7,12 +7,18 @@ redis:
 banksystemapi:
   image:
     repository: bridzinppp/banksystem-api
-    tag: "1.0.9"
+    tag: "1.0.10"
 banksystemconsumer:
   image:
     repository: bridzinppp/banksystem-consumer-host
-    tag: "1.0.9"
+    tag: "1.0.10"
 banksystemworker:
   image:
     repository: bridzinppp/banksystem-worker-host
-    tag: "1.0.9"
+    tag: "1.0.10"
+  sqlServer:
+    port: 1433
+    database: BankSystem
+  connectionStringSecret:
+    name: ""
+    key: ConnectionStrings__DefaultConnection

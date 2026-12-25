@@ -1,0 +1,11 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: banksystem-reverseproxy-pdb
+  labels:
+    app: banksystem-reverseproxy-api
+spec:
+  minAvailable: 1  
+  selector:
+    matchLabels:
+      app: banksystem-reverseproxy-api

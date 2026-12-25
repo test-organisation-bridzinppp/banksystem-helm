@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: banksystem-reverseproxy-sa
+  labels:
+    app: banksystem-reverseproxy-api
+automountServiceAccountToken: true

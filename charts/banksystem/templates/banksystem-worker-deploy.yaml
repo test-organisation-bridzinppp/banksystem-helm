@@ -21,15 +21,7 @@ spec:
               image: {{ .Values.banksystemworker.image.repository }}:{{ .Values.banksystemworker.image.tag }}
               envFrom:
               - configMapRef:
-                  name: banksystem-worker-cfgmap
-              {{- if .Values.banksystemworker.connectionStringSecret.name }}
-              env:
-              - name: ConnectionStrings__DefaultConnection
-                valueFrom:
-                  secretKeyRef:
-                    name: {{ .Values.banksystemworker.connectionStringSecret.name | quote }}
-                    key: {{ .Values.banksystemworker.connectionStringSecret.key | quote }}
-              {{- end }}
+                  name: banksystem-worker-cfgmap              
               ports:
               - containerPort: 8080
                 name: http

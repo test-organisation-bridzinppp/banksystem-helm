@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: banksystem-reverseproxy-npsvc
+  name: banksystem-reverseproxy-npsvc
+  namespace: banksystem
+spec:
+  ports:
+  - name: port
+    port: 8080
+    protocol: TCP
+    targetPort: 8080
+    nodeport: 30001
+  selector:
+    app: banksystem-reverseproxy-api
+  type: NodePort
